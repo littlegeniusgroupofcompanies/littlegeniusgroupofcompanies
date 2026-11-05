@@ -29,15 +29,6 @@ To simplify life through innovation — by building smart, reliable, and meaning
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-
----
-
-## 📊 GitHub Stats:
-
-![Kumara Guru M's GitHub Stats](https://github-readme-stats.vercel.app/api?username=littlegeniusgroupofcompanies&show_icons=true&theme=tokyonight&rank_icon=github)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=littlegeniusgroupofcompanies&layout=compact&theme=tokyonight)
-
 ---
 
 ## 🏆 GitHub Trophies
