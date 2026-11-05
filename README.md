@@ -31,10 +31,4 @@ To simplify life through innovation — by building smart, reliable, and meaning
 
 ---
 
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=littlegeniusgroupofcompanies&theme=algolia)
-
----
-
 > Follow us to see how we're changing the future with tech!
