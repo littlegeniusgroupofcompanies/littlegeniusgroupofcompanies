@@ -1,36 +1,58 @@
-# 🚀 Little Genius Development
+<table align="center" width="100%">
+  <tr>
+    <td width="130" align="center" valign="middle">
+      <img src="https://i.ibb.co/F4VBQTrk/LGDT-LOGO.png" alt="Little Genius Development Logo" width="110" />
+    </td>
+    <td align="left" valign="middle">
+      <h1>🚀 Little Genius Development</h1>
+      <p><b>Innovation &nbsp;|&nbsp; Engineering &nbsp;|&nbsp; Technology</b><br/>
+      <i>A Software Engineering Division of Little Genius Group of Companies</i></p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:2563EB,100:7C3AED&height=220&section=header&text=Little%20Genius%20Development&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Innovation%20%7C%20Engineering%20%7C%20Technology&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C8FF&center=true&vCenter=true&width=850&lines=Building+Innovative+Software;Engineering+Modern+Digital+Solutions;Developing+Powerful+Android+%26+TV+Apps;Broadcasting+%26+Cloud+Streaming+Systems;Technology+Driven+by+Creativity" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C8FF&center=true&vCenter=true&width=850&lines=Building+Innovative+Software;Engineering+Modern+Digital+Solutions;Developing+Powerful+Android+Apps;Technology+Driven+by+Creativity;Building+Technology+That+Matters" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/Organization-Little%20Genius%20Group%20of%20Companies-2563EB?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Focus-Software%20%26%20Mobile%20Engineering-7C3AED?style=for-the-badge&logo=android" />
+  <img src="https://img.shields.io/badge/Status-Actively%20Innovating-00C853?style=for-the-badge&logo=rocket" />
+  <img src="https://komarev.com/ghpvc/?username=littlegeniusgroupofcompanies&label=PROFILE%20VISITORS&color=blueviolet&style=for-the-badge" alt="Profile Visitors" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Organization-Little%20Genius%20Group%20of%20Companies-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Innovation-Driven-00C853?style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/littlegeniusgroupofcompanies?label=Followers&style=social" />
+  <img src="https://img.shields.io/github/stars/littlegeniusgroupofcompanies?label=Total%20Stars&style=social" />
+  <img src="https://img.shields.io/badge/License-Proprietary%20%26%20Open%20Source-1E293B?style=flat-square&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20Web%20%7C%20Cloud%20%7C%20IoT-0284C7?style=flat-square" />
 </p>
 
 ---
 
 ## 🌐 Who We Are
 
-**Little Genius Development** is a software development division of the **Little Genius Group of Companies**, focused on designing, engineering, and delivering high-quality, technically advanced software solutions.
+**Little Genius Development** is the software engineering and technology division of the **Little Genius Group of Companies**, focused on designing, engineering, and delivering high-quality, technically advanced software solutions.
 
-We transform ideas into technology — building modern applications, powerful digital platforms, and reliable software experiences designed for the real world.
+We transform ideas into technology — building modern mobile applications, connected digital platforms, broadcast automation workflows, and reliable software experiences designed for the real world.
 
----
+<table>
+<tr>
+<td width="50%">
 
-## 💡 Our Vision
-
+### 💡 Our Vision
 > To create meaningful technology that simplifies life, empowers people, and transforms ideas into powerful digital experiences.
 
-## 🎯 Our Mission
+</td>
+<td width="50%">
 
-To simplify life through innovation — by building smart, reliable, secure, and meaningful technology that empowers users of all ages.
+### 🎯 Our Mission
+> To simplify life through innovation — by building smart, reliable, secure, and meaningful technology that empowers users of all ages.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -40,29 +62,28 @@ To simplify life through innovation — by building smart, reliable, secure, and
 <tr>
 <td width="50%">
 
-### 📱 Android Development
-Modern, intuitive and powerful Android applications.
+### 📱 Android & TV App Development
+Modern, intuitive, and high-performance Android mobile and smart TV applications engineered with Kotlin & Java.
 
 </td>
 <td width="50%">
 
-### 💻 Software Engineering
-High-performance software solutions for productivity and real-world challenges.
+### 💻 Full-Stack Software Engineering
+Scalable web applications, REST APIs, and automated backend systems built for real-world challenges.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%">
 
-### 🌐 Digital Technologies
-Connected digital platforms and modern web technologies.
+### 📡 Streaming & Cloud Infrastructure
+Live media distribution, broadcast automation, and high-availability digital ecosystems.
 
 </td>
 <td width="50%">
 
-### 🔐 Secure & Reliable Software
-Developing scalable, efficient, and user-focused digital solutions.
+### 🔐 Secure & Reliable Systems
+Resilient architectures with clean UI/UX, strong security, and continuous delivery.
 
 </td>
 </tr>
@@ -70,36 +91,34 @@ Developing scalable, efficient, and user-focused digital solutions.
 
 ---
 
-## 🛠️ Technologies & Tools
-
-### 💻 Programming Languages
+## 🛠️ Technologies & Engineering Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,php,js,ts,html,css,androidstudio,flutter,firebase,mysql,sqlite,linux,ubuntu,nginx,docker,git,github,vscode,postman&perline=7" />
 </p>
-
-### ⚙️ Platforms & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=androidstudio,firebase,mysql,git,github" />
-</p>
-
-### 🧰 Development Environment
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
 </p>
 
 ---
 
-# 📊 GitHub Analytics
+# 📊 GitHub Analytics & Top Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=littlegeniusgroupofcompanies&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=littlegeniusgroupofcompanies&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=littlegeniusgroupofcompanies&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=littlegeniusgroupofcompanies&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" />
 </p>
 
 ---
@@ -107,15 +126,21 @@ Developing scalable, efficient, and user-focused digital solutions.
 # 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=littlegeniusgroupofcompanies&theme=tokyonight&hide_border=true&border_radius=10" width="80%" />
+  <img src="https://streak-stats.demolab.com?user=littlegeniusgroupofcompanies&theme=tokyonight&hide_border=true&border_radius=10" width="82%" />
 </p>
 
 ---
 
-# 📈 Contribution Activity
+# 📈 Activity Timeline & Productive Coding Hours
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/littlegeniusgroupofcompanies/littlegeniusgroupofcompanies/main/output/activity-graph.svg" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=littlegeniusgroupofcompanies&theme=tokyonight" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=littlegeniusgroupofcompanies&theme=tokyonight" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=littlegeniusgroupofcompanies&theme=tokyonight" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=littlegeniusgroupofcompanies&theme=tokyonight&utcOffset=5.5" width="32%" />
 </p>
 
 ---
@@ -128,15 +153,7 @@ Developing scalable, efficient, and user-focused digital solutions.
 
 ---
 
-# 📅 Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/littlegeniusgroupofcompanies" width="100%" alt="GitHub Contribution Calendar" />
-</p>
-
----
-
-# 🐍 Contribution Snake
+# 🐍 Interactive Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/littlegeniusgroupofcompanies/littlegeniusgroupofcompanies/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%" />
@@ -144,10 +161,27 @@ Developing scalable, efficient, and user-focused digital solutions.
 
 ---
 
-# 👀 Profile Visitors
+# 🕹️ Developer Quote & Coding Humor
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=littlegeniusgroupofcompanies&label=PROFILE%20VISITORS&color=blueviolet&style=for-the-badge" alt="Profile Visitors" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" width="75%" />
+</p>
+
+---
+
+# 📌 Featured Repositories
+
+<p align="center">
+  <a href="https://github.com/littlegeniusgroupofcompanies/AdaptiveTeams">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=littlegeniusgroupofcompanies&repo=AdaptiveTeams&theme=tokyonight&hide_border=true" width="49%" />
+  </a>
+  <a href="https://github.com/littlegeniusgroupofcompanies/littlegeniusgroupofcompanies">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=littlegeniusgroupofcompanies&repo=littlegeniusgroupofcompanies&theme=tokyonight&hide_border=true" width="49%" />
+  </a>
 </p>
 
 ---
@@ -156,10 +190,13 @@ Developing scalable, efficient, and user-focused digital solutions.
 
 <p align="center">
   <a href="https://github.com/littlegeniusgroupofcompanies?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-Our%20Repositories-blue?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/Explore-Our%20Repositories-2563EB?style=for-the-badge&logo=github" />
   </a>
   <a href="https://github.com/littlegeniusgroupofcompanies">
-    <img src="https://img.shields.io/badge/Follow-Little%20Genius-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/Follow-Little%20Genius-7C3AED?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/littlegeniusgroupofcompanies?tab=stars">
+    <img src="https://img.shields.io/badge/Starred-Projects-00C853?style=for-the-badge&logo=github" />
   </a>
 </p>
 
@@ -170,9 +207,6 @@ Developing scalable, efficient, and user-focused digital solutions.
 </p>
 
 <p align="center">
-  <b>🚀 Building technology. Solving problems. Creating possibilities.</b>
-</p>
-
-<p align="center">
+  <b>🚀 Building technology. Solving problems. Creating possibilities.</b><br/>
   <i>Follow Little Genius Development — where ideas meet innovation.</i>
 </p>
