@@ -115,7 +115,7 @@ Developing scalable, efficient, and user-focused digital solutions.
 # 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=littlegeniusgroupofcompanies&bg_color=0D1117&color=58A6FF&line=7C3AED&point=00C8FF&area=true&hide_border=true" width="100%" />
+  <img src="https://raw.githubusercontent.com/littlegeniusgroupofcompanies/littlegeniusgroupofcompanies/main/output/activity-graph.svg" alt="Contribution Activity Graph" width="100%" />
 </p>
 
 ---
@@ -123,7 +123,7 @@ Developing scalable, efficient, and user-focused digital solutions.
 # 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=littlegeniusgroupofcompanies&theme=discord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" width="100%" />
+  <img src="https://raw.githubusercontent.com/littlegeniusgroupofcompanies/littlegeniusgroupofcompanies/main/output/trophies.svg" alt="GitHub Achievements" width="100%" />
 </p>
 
 ---
